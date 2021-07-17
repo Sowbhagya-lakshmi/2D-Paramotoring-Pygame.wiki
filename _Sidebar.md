@@ -1,0 +1,7 @@
+* [Home](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki)
+* [Game-Flow](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Flow)
+* [Game-Controls](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Controls)
+* [Installation](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Installation)
+* [Release](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Release)
+* [Resources](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Resources)
+* [Credits](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Credits)
