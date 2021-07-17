@@ -4,13 +4,19 @@ Para-Escapade is a 2D game developed using Pygame depicting the adventurous jour
 
 The game consists of two modes for controlling the player - Mouse Control, Hand Gesture Control.
 
-* [Game Flow](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Flow)
+### **CONTENTS**
 
-* [Game Controls](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Controls)
+* [Game-Flow](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Flow)
+
+* [Game-Controls](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Controls)
+
+* [Installation](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Installation)
 
 * [Resources](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Resources)
 
 * [Credits](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Credits)
+
+* [Release](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Release)
 
 
 
