@@ -28,7 +28,7 @@
 
 ### Executable file
 
-  Download the zip file from the Release section and double click the main.exe file. The game window will open.
+Download the zip file from the Release section and double click the main.exe file. The game window will open.
 
 ***
 
