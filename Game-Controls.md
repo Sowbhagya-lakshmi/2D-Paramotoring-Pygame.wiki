@@ -11,7 +11,7 @@ Controlling the movement of the player by moving the mouse as desired.
 
 Controlling the movement of the player by moving the hand considering the top point of the index finger as reference.
 
- **How is it done?**
+ **How it is done?**
  
 Hand Gesture Recognition is performed in the game by using a prebuilt Python package [Mediapipe](https://mediapipe.dev/).
 
