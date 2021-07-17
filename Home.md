@@ -1,8 +1,8 @@
 # PARA-ESCAPADE
     
-Para-Escapade is a 2D game developed using Pygame depicting the adventurous journey of a paramotorer.
+Para-Escapade is a 2D game developed using Pygame depicting the adventurous journey of a paramotorer. The protagonist of the game flies to reach her destination despite all the obstacles in her way.
 
-It consists of two modes for controlling the player - Mouse Control, Hand Gesture Control.
+The game consists of two modes for controlling the player - Mouse Control, Hand Gesture Control.
 
 * [Game Flow](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Flow)
 
