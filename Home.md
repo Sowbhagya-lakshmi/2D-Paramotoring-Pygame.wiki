@@ -1,12 +1,16 @@
-1. [Home](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki)
+# PARA-ESCAPADE
+    
+Para-Escapade is a 2D game developed using Pygame depicting the adventurous journey of a paramotorer.
 
-2. [Description](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Description)
+It consists of two modes for controlling the player - Mouse Control, Hand Gesture Control.
 
-3. [Technical Details](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Technical-Details)
+* [Description](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Description)
 
-4. [Resources](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Resources)
+* [Technical Details](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Technical-Details)
 
-5. [Credits](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Credits)
+* [Resources](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Resources)
+
+* [Credits](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Credits)
 
 
 
