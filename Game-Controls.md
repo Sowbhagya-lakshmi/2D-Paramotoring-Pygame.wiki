@@ -4,4 +4,5 @@ This Paramotoring Game consists of 2 modes for controlling the player's movement
 
 MOUSE CONTROL
 
+
 HAND GESTURE CONTROL
