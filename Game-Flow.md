@@ -7,8 +7,12 @@ The scene opens with the protagonist(player) paramotoring in the countryside. Th
 
 **LEVEL-1**
 ![Level-1](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/blob/game-integration/Images_wiki/Level-1.jpg)
+
+
 **LEVEL-2**
 ![Level-2](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/blob/game-integration/Images_wiki/Level-2.jpg)
+
+
 **LEVEL-3**
 ![Level-3](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/blob/game-integration/Images_wiki/Level-3.jpg)
 
