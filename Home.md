@@ -6,7 +6,7 @@ It consists of two modes for controlling the player - Mouse Control, Hand Gestur
 
 * [Description](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Description)
 
-* [Technical Details](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Technical-Details)
+* [Game Controls](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Game-Controls)
 
 * [Resources](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Resources)
 
