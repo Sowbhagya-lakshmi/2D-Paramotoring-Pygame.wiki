@@ -1,7 +1,7 @@
-**Trailer**
+### **Trailer**
 
 Harshan, Kishore
 
-**Game Logo**
+### **Game Logo**
 
 Kishore, Rithvik
