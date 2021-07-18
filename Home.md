@@ -14,11 +14,13 @@ The game consists of two modes for controlling the player - Mouse Control, Hand 
 
 * [Installation](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Installation)
 
+* [Release](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Release)
+
 * [Resources](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Resources)
 
 * [Credits](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Credits)
 
-* [Release](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/wiki/Release)
+
 
 
 
