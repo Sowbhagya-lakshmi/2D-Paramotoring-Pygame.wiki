@@ -1,6 +1,6 @@
 # PARA-ESCAPADE
     
-![](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/blob/game-integration/Images_wiki/ICON.png)
+![ICON](https://github.com/Sowbhagya-lakshmi/2D-Paramotoring-Pygame/blob/game-integration/Images_wiki/ICON.png)
 
 Para-Escapade is a 2D game developed using Pygame depicting the adventurous journey of a paramotorer. The protagonist of the game flies to reach her destination despite all the obstacles in her way.
 
